@@ -49,7 +49,7 @@
 آخرین نسخه افزونه برای مرورگر Google Chrome را می‌توانید مستقیما از Chrome Web Store نصب کنید.
 
 ```
-‍‍‍https://chromewebstore.google.com/detail/mlfokglbmlcembbcamgniolbcghonbaj
+https://chromewebstore.google.com/detail/leakfa-alert/mlfokglbmlcembbcamgniolbcghonbaj
 ```
 
 آخرین نسخه افزونه برای مرورگر Microsoft Edge را می‌توانید مستقیما از Microsoft Edge Add-ons نصب کنید.
