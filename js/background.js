@@ -1,4 +1,6 @@
-importScripts('i18n.js', 'theme.js', 'notifications.js', 'matching.js');
+if (typeof importScripts === 'function') {
+    importScripts('i18n.js', 'theme.js', 'notifications.js', 'matching.js');
+}
 
 chrome.tabs.onUpdated.addListener((tabId, changeInfo, tab) => {
     if (changeInfo.status === 'loading') {
