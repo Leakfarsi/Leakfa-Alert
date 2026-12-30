@@ -50,7 +50,7 @@ Privacy is the core principle of this project.
 Install the extension for Google Chrome directly from the Chrome Web Store.
 
 ```
-‍‍‍https://chromewebstore.google.com/detail/mlfokglbmlcembbcamgniolbcghonbaj
+https://chromewebstore.google.com/detail/leakfa-alert/mlfokglbmlcembbcamgniolbcghonbaj
 ```
 
 Install the extension for Microsoft Edge directly from the Microsoft Edge Add-ons.
