@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Leakfa Alert",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Alerts you before entering a site that has appeared in a known data breach, checked locally against a public breach list.",
   "homepage_url": "https://leakfa.com",
   "permissions": [
@@ -27,6 +27,22 @@
     "http://*/*"
   ],
   "background": {
-    "service_worker": "js/background.js"
+    "service_worker": "js/background.js",
+    "scripts": [
+      "js/i18n.js",
+      "js/theme.js",
+      "js/notifications.js",
+      "js/matching.js",
+      "js/background.js"
+    ]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "alert@leakfa.com",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
   }
 }
